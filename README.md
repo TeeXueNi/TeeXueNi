@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Xue Ni 👋
 
-<!--
-**TeeXueNi/TeeXueNi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[A Graduated computer science student from Multimedia University]
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=java,py,js,cs,cpp,php,dart)](https://skillicons.dev)
+
+**Web & Mobile**
+
+[![Web & Mobile](https://skillicons.dev/icons?i=html,css,flutter)](https://skillicons.dev)
+
+![RESTful API](https://img.shields.io/badge/RESTful%20API-009688?style=for-the-badge)
+
+**Data Science & ML**
+
+[![ML](https://skillicons.dev/icons?i=tensorflow)](https://skillicons.dev)
+
+![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Tools**
+
+[![Tools](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
+
+## 📫 Reach me
+- Email: teexueni041206@gmail.com
