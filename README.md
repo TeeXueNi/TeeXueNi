@@ -24,6 +24,7 @@
 **Tools**
 
 [![Tools](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
+![LDAP](https://img.shields.io/badge/LDAP-4B6EAF?style=for-the-badge)
 
 ## 📫 Reach me
 - Email: teexueni041206@gmail.com
